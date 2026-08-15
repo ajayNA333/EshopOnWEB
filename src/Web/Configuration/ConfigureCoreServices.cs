@@ -23,7 +23,7 @@ public static class ConfigureCoreServices
         services.AddSingleton<IUriComposer>(new UriComposer(catalogSettings));
 
         services.AddScoped(typeof(IAppLogger<>), typeof(LoggerAdapter<>));
-        services.AddTransient<IEmailSender, LoggerEmailSender>();
+        services.AddTransient<IEmailSender, AzureCommunicationEmailSender>();
 
         return services;
     }
