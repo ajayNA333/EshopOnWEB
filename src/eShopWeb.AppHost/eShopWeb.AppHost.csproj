@@ -9,11 +9,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.Azure.Functions" />
     <PackageReference Include="Aspire.Hosting.Seq" />
     <PackageReference Include="NimblePros.Metronome" />
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\..\OrderDeliveryService\OrderDeliveryService.csproj" />
     <ProjectReference Include="..\BlazorAdmin\BlazorAdmin.csproj" />
     <ProjectReference Include="..\PublicApi\PublicApi.csproj" />
     <ProjectReference Include="..\Web\Web.csproj" />
